@@ -1,0 +1,108 @@
+.page {
+  min-height: 100vh;
+  width: 100%;
+
+  padding: 3rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  background-color: #f5f9ff;
+  background-image: url('/assets/images/Mountain-BG.png');
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
+  font-family: system-ui, sans-serif;
+  color: #111827;
+}
+
+
+
+.top {
+  margin-bottom: 2rem;
+}
+
+.date {
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.subtitle {
+  color: #9ca3af;
+}
+
+.quote-block {
+  max-width: 900px;
+  margin-bottom: 2rem;
+}
+
+.quote {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.author {
+  margin-top: 0.7rem;
+  color: #38bdf8;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  transition: 0.4s ease;
+}
+
+.card-animate {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.challenge-bar {
+  width: 80%;
+  max-width: 720px;
+  margin: 0 auto;
+  margin-top: -1.2rem;
+  padding: 1rem 1.4rem;
+  background: #fff;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.challenge-icon {
+  width: 44px;
+  height: 44px;
+  background: #fee2e2;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fb7185;
+}
+
+.cta {
+  margin-top: 2rem;
+  padding: 0.9rem 2rem;
+  background: linear-gradient(135deg, #38bdf8, #22c1c3);
+  border: none;
+  border-radius: 999px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 14px 30px rgba(56, 189, 248, 0.35);
+}

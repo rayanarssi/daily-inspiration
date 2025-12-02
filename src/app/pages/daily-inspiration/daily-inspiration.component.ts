@@ -1,5 +1,5 @@
-import { Component } from '@angular/core';
-import { NgIf, NgClass, DatePipe } from '@angular/common';
+import { Component, OnInit } from '@angular/core';
+import { CommonModule } from '@angular/common'; // gives *ngIf, ngClass, date, etc.
 import {
   Inspiration,
   InspirationService,
@@ -8,7 +8,7 @@ import {
 @Component({
   selector: 'app-daily-inspiration',
   standalone: true,
-  imports: [],
+  imports: [CommonModule], // <-- important!
   templateUrl: './daily-inspiration.component.html',
   styleUrl: './daily-inspiration.component.css',
 })

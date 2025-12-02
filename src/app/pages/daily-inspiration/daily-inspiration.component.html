@@ -1,1 +1,30 @@
-<p>daily-inspiration works!</p>
+<div class="page" *ngIf="inspiration">
+  <div class="top">
+    <p class="date">✨ {{ today | date: 'EEEE, MMMM d, y' }}</p>
+    <h1 class="title">Your Daily Inspiration</h1>
+    <p class="subtitle">Start your day with positivity</p>
+  </div>
+
+  <div class="quote-block">
+    <p class="quote">“{{ inspiration.quote }}”</p>
+    <p class="author">{{ inspiration.author }}</p>
+  </div>
+
+  <div class="card" [ngClass]="{ 'card-animate': isAnimating }">
+    
+
+    <div class="challenge-bar">
+      <div class="challenge-icon"><span>✦</span></div>
+      <div class="challenge-text">
+        <p class="challenge-title">Today’s Challenge</p>
+        <p class="challenge-description">
+          {{ inspiration.challenge }}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <button class="cta" (click)="getNewInspiration()">
+    Get New Inspiration
+  </button>
+</div>
